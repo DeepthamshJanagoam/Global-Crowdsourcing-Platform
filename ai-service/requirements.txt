@@ -1,0 +1,14 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic-settings==2.7.1
+pillow==11.1.0
+
+# Install these when you are ready to run GPU generation:
+# torch
+# torchvision
+# diffusers
+# transformers
+# accelerate
+# safetensors
+# opencv-python
+# realesrgan

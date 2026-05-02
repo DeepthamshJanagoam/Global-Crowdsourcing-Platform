@@ -1,0 +1,17 @@
+__pycache__/
+.venv/
+node_modules/
+dist/
+build/
+frontend/build/
+.env
+*.pyc
+*.db
+ai-service/vendor/
+data/raw/
+storage/uploads/*
+storage/generated/*
+storage/upscaled/*
+!storage/uploads/.gitkeep
+!storage/generated/.gitkeep
+!storage/upscaled/.gitkeep
